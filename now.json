@@ -1,26 +1,29 @@
 {
   "user": "JiawenZhu",
   "latest": {
-    "name": "little-wallet-server",
-    "url": "https://github.com/JiawenZhu/little-wallet-server",
-    "description": "Little Wallet server: split a bill and get paid back with Venmo or PayPal. PayPal AI Hackathon.",
-    "homepage": null,
-    "language": "JavaScript",
-    "languageColor": "#f1e05a",
-    "pushedAt": "2026-11-27T20:51:49Z",
+    "name": "stackhouse-hq",
+    "url": "https://github.com/JiawenZhu/stackhouse-hq",
+    "description": "Realistic 3D Multi-Floor GitHub Agent Headquarters powered by Firebase AI Logic Hybrid Inference (Gemini Nano on-device + Cloud Gemini 3.8 Flash fallback), Cloud Firestore & WebGPU Voice",
+    "homepage": "https://stackhouse-hybrid-2026.web.app",
+    "language": "TypeScript",
+    "languageColor": "#3178c6",
+    "pushedAt": "2026-11-28T03:31:25Z",
     "stars": 0,
-    "topics": [],
+    "topics": [
+      "buildhybridai",
+      "coding-agents",
+      "firebase",
+      "firebase-ai-logic",
+      "firestore",
+      "gemini-nano"
+    ],
     "commit": {
-      "message": "Add interactive web bill splitter with live PayPal/Venmo sandbox links",
-      "sha": "5268649",
-      "url": "https://github.com/JiawenZhu/little-wallet-server/commit/52686492131313f75716ca3f1150c4e232533194",
-      "date": "2026-11-27T20:51:47Z"
+      "message": "docs: add Architecture at a Glance diagram to README and Devpost subm…",
+      "sha": "b485ca7",
+      "url": "https://github.com/JiawenZhu/stackhouse-hq/commit/b485ca713ef6ad69caef7aab0fdd85402e1f9056",
+      "date": "2026-11-28T03:31:24Z"
     },
     "activity": [
-      {
-        "date": "2026-11-14",
-        "count": 0
-      },
       {
         "date": "2026-11-15",
         "count": 0
@@ -71,11 +74,26 @@
       },
       {
         "date": "2026-11-27",
-        "count": 1
+        "count": 4
+      },
+      {
+        "date": "2026-11-28",
+        "count": 0
       }
     ]
   },
   "recent": [
+    {
+      "name": "little-wallet-server",
+      "url": "https://github.com/JiawenZhu/little-wallet-server",
+      "description": "Little Wallet server: split a bill and get paid back with Venmo or PayPal. PayPal AI Hackathon.",
+      "homepage": null,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "pushedAt": "2026-11-27T20:51:49Z",
+      "stars": 0,
+      "topics": []
+    },
     {
       "name": "little-wallet",
       "url": "https://github.com/JiawenZhu/little-wallet",
@@ -119,21 +137,10 @@
       "pushedAt": "2026-10-12T16:12:56Z",
       "stars": 0,
       "topics": []
-    },
-    {
-      "name": "restage",
-      "url": "https://github.com/JiawenZhu/restage",
-      "description": "An agent that edits images toward a stated outcome — UGC first, room staging second. Design phase.",
-      "homepage": "https://restage-studio.web.app",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "pushedAt": "2026-08-31T00:58:36Z",
-      "stars": 1,
-      "topics": []
     }
   ],
   "contributions": {
-    "total": 1264,
+    "total": 1269,
     "currentStreak": 1,
     "longestStreak": 9,
     "busiest": {
@@ -1724,7 +1731,11 @@
         },
         {
           "date": "2026-11-27",
-          "count": 5
+          "count": 10
+        },
+        {
+          "date": "2026-11-28",
+          "count": 0
         }
       ]
     ]
