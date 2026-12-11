@@ -12,7 +12,7 @@ I'm a full-stack engineer who turns complex data into clean, trustworthy product
 ## 🧱 What I'm building right now
 
 <!-- now-building:start -->
-<a href="https://stackhouse-hybrid-2026.web.app"><img src="assets/now-building.svg?v=11102006" alt="Building right now: stackhouse-hq. Realistic 3D Multi-Floor GitHub Agent Headquarters powered by Firebase AI Logic Hybrid Inference (Gemini Nano on-device + Cloud Gemini 3.8 Flash fallback), Cloud Firestore &amp; WebGPU Voice" width="100%"></a>
+<a href="https://stackhouse-hybrid-2026.web.app"><img src="assets/now-building.svg?v=9b1688e7" alt="Building right now: stackhouse-hq. Realistic 3D Multi-Floor GitHub Agent Headquarters powered by Firebase AI Logic Hybrid Inference (Gemini Nano on-device + Cloud Gemini 3.8 Flash fallback), Cloud Firestore &amp; WebGPU Voice" width="100%"></a>
 
 <details>
 <summary><b>What else I've touched lately</b></summary>
