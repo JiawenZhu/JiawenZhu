@@ -140,44 +140,14 @@
     }
   ],
   "contributions": {
-    "total": 1345,
-    "currentStreak": 7,
+    "total": 1346,
+    "currentStreak": 8,
     "longestStreak": 9,
     "busiest": {
       "date": "2026-08-22",
       "count": 46
     },
     "weeks": [
-      [
-        {
-          "date": "2025-12-07",
-          "count": 0
-        },
-        {
-          "date": "2025-12-08",
-          "count": 0
-        },
-        {
-          "date": "2025-12-09",
-          "count": 0
-        },
-        {
-          "date": "2025-12-10",
-          "count": 0
-        },
-        {
-          "date": "2025-12-11",
-          "count": 0
-        },
-        {
-          "date": "2025-12-12",
-          "count": 0
-        },
-        {
-          "date": "2025-12-13",
-          "count": 2
-        }
-      ],
       [
         {
           "date": "2025-12-14",
@@ -1735,6 +1705,12 @@
         },
         {
           "date": "2026-12-12",
+          "count": 1
+        }
+      ],
+      [
+        {
+          "date": "2026-12-13",
           "count": 0
         }
       ]
