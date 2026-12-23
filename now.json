@@ -1,33 +1,22 @@
 {
   "user": "JiawenZhu",
   "latest": {
-    "name": "stackhouse-hq",
-    "url": "https://github.com/JiawenZhu/stackhouse-hq",
-    "description": "Realistic 3D Multi-Floor GitHub Agent Headquarters powered by Firebase AI Logic Hybrid Inference (Gemini Nano on-device + Cloud Gemini 3.8 Flash fallback), Cloud Firestore & WebGPU Voice",
-    "homepage": "https://stackhouse-hybrid-2026.web.app",
-    "language": "TypeScript",
-    "languageColor": "#3178c6",
-    "pushedAt": "2026-11-30T00:57:31Z",
+    "name": "little-wallet",
+    "url": "https://github.com/JiawenZhu/little-wallet",
+    "description": "Tactile personal finance & bill-splitting iOS app putting AI behind the wheel of PayPal.",
+    "homepage": "https://paypalaihackathon.devpost.com/",
+    "language": "Swift",
+    "languageColor": "#F05138",
+    "pushedAt": "2026-12-23T09:33:56Z",
     "stars": 0,
-    "topics": [
-      "buildhybridai",
-      "coding-agents",
-      "firebase",
-      "firebase-ai-logic",
-      "firestore",
-      "gemini-nano"
-    ],
+    "topics": [],
     "commit": {
-      "message": "Merge pull request #3 from JiawenZhu/claude/eloquent-khayyam-c4729f",
-      "sha": "7008ab8",
-      "url": "https://github.com/JiawenZhu/stackhouse-hq/commit/7008ab8dcfd378f530c02e820606c39ad3d44348",
-      "date": "2026-11-30T00:57:31Z"
+      "message": "Phone script never deletes backups",
+      "sha": "dcd2c33",
+      "url": "https://github.com/JiawenZhu/little-wallet/commit/dcd2c3375b104c5ea6f2f668cda47a1d96714d1b",
+      "date": "2026-12-23T09:33:54Z"
     },
     "activity": [
-      {
-        "date": "2026-12-09",
-        "count": 0
-      },
       {
         "date": "2026-12-10",
         "count": 0
@@ -79,10 +68,32 @@
       {
         "date": "2026-12-22",
         "count": 0
+      },
+      {
+        "date": "2026-12-23",
+        "count": 8
       }
     ]
   },
   "recent": [
+    {
+      "name": "stackhouse-hq",
+      "url": "https://github.com/JiawenZhu/stackhouse-hq",
+      "description": "Realistic 3D Multi-Floor GitHub Agent Headquarters powered by Firebase AI Logic Hybrid Inference (Gemini Nano on-device + Cloud Gemini 3.8 Flash fallback), Cloud Firestore & WebGPU Voice",
+      "homepage": "https://stackhouse-hybrid-2026.web.app",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "pushedAt": "2026-11-30T00:57:31Z",
+      "stars": 0,
+      "topics": [
+        "buildhybridai",
+        "coding-agents",
+        "firebase",
+        "firebase-ai-logic",
+        "firestore",
+        "gemini-nano"
+      ]
+    },
     {
       "name": "little-wallet-server",
       "url": "https://github.com/JiawenZhu/little-wallet-server",
@@ -91,17 +102,6 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "pushedAt": "2026-11-27T20:51:49Z",
-      "stars": 0,
-      "topics": []
-    },
-    {
-      "name": "little-wallet",
-      "url": "https://github.com/JiawenZhu/little-wallet",
-      "description": "Tactile personal finance & bill-splitting iOS app putting AI behind the wheel of PayPal.",
-      "homepage": "https://paypalaihackathon.devpost.com/",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "pushedAt": "2026-11-27T20:48:36Z",
       "stars": 0,
       "topics": []
     },
@@ -140,7 +140,7 @@
     }
   ],
   "contributions": {
-    "total": 1325,
+    "total": 1333,
     "currentStreak": 1,
     "longestStreak": 9,
     "busiest": {
@@ -1720,6 +1720,10 @@
         {
           "date": "2026-12-22",
           "count": 0
+        },
+        {
+          "date": "2026-12-23",
+          "count": 8
         }
       ]
     ]
