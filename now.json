@@ -18,10 +18,6 @@
     },
     "activity": [
       {
-        "date": "2026-12-18",
-        "count": 0
-      },
-      {
         "date": "2026-12-19",
         "count": 0
       },
@@ -71,6 +67,10 @@
       },
       {
         "date": "2026-12-31",
+        "count": 0
+      },
+      {
+        "date": "2027-01-01",
         "count": 0
       }
     ]
@@ -141,7 +141,7 @@
   ],
   "contributions": {
     "total": 1349,
-    "currentStreak": 1,
+    "currentStreak": 0,
     "longestStreak": 9,
     "busiest": {
       "date": "2026-08-22",
@@ -1727,6 +1727,10 @@
         },
         {
           "date": "2026-12-31",
+          "count": 0
+        },
+        {
+          "date": "2027-01-01",
           "count": 0
         }
       ]
